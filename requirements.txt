@@ -1,0 +1,14 @@
+pydantic
+python-dotenv
+langgraph
+langchain
+langchain-core
+langchain-tavily
+langchain-openai
+langsmith
+matplotlib
+seaborn
+pandas
+pymysql
+scikit-learn
+chainlit
